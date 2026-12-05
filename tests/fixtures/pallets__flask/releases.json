@@ -1,0 +1,38 @@
+[
+  {
+    "id": 3002,
+    "tag_name": "3.2.0rc1",
+    "name": "3.2.0 Release Candidate",
+    "html_url": "https://github.com/pallets/flask/releases/tag/3.2.0rc1",
+    "author": { "login": "frank" },
+    "prerelease": true,
+    "draft": false,
+    "created_at": "2026-12-04T11:00:00Z",
+    "published_at": "2026-12-04T11:00:00Z",
+    "body": "Preview release for testing."
+  },
+  {
+    "id": 3001,
+    "tag_name": "3.1.0",
+    "name": "3.1.0",
+    "html_url": "https://github.com/pallets/flask/releases/tag/3.1.0",
+    "author": { "login": "frank" },
+    "prerelease": false,
+    "draft": false,
+    "created_at": "2026-12-03T09:00:00Z",
+    "published_at": "2026-12-03T09:00:00Z",
+    "body": "Stable release with session fixes."
+  },
+  {
+    "id": 3000,
+    "tag_name": "3.0.0",
+    "name": "3.0.0",
+    "html_url": "https://github.com/pallets/flask/releases/tag/3.0.0",
+    "author": { "login": "frank" },
+    "prerelease": false,
+    "draft": false,
+    "created_at": "2026-10-01T09:00:00Z",
+    "published_at": "2026-10-01T09:00:00Z",
+    "body": "Old stable release."
+  }
+]

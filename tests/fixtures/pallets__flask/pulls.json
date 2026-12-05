@@ -1,0 +1,32 @@
+[
+  {
+    "id": 2001,
+    "number": 502,
+    "html_url": "https://github.com/pallets/flask/pull/502",
+    "title": "Refactor test client",
+    "body": "Splits helpers into a fixture module.",
+    "user": { "login": "dave" },
+    "state": "closed",
+    "draft": false,
+    "labels": [{ "name": "tests" }],
+    "base": { "ref": "main" },
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-05T06:20:00Z",
+    "merged_at": "2026-12-05T06:20:00Z"
+  },
+  {
+    "id": 2000,
+    "number": 480,
+    "html_url": "https://github.com/pallets/flask/pull/480",
+    "title": "Old dependency bump",
+    "body": "Already merged long ago.",
+    "user": { "login": "erin" },
+    "state": "closed",
+    "draft": false,
+    "labels": [],
+    "base": { "ref": "main" },
+    "created_at": "2026-11-18T10:00:00Z",
+    "updated_at": "2026-11-20T10:00:00Z",
+    "merged_at": "2026-11-20T10:00:00Z"
+  }
+]

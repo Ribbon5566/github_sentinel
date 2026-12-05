@@ -1,0 +1,40 @@
+github:
+  # 从该环境变量读取 GitHub Token，留空则未认证访问
+  token_env: GITHUB_TOKEN
+  base_url: https://api.github.com
+  # 首次抓取（无历史状态）时回看的天数
+  lookback_days: 3
+  # 每类端点最多翻页数（每页 100 条）
+  max_pages: 3
+  # api: 真实 GitHub API；fixture: 从本地 fixture 目录读取（离线演示/测试）
+  source: api
+  fixture_dir: tests/fixtures
+
+storage:
+  data_dir: ./data
+
+notification:
+  console:
+    enabled: true
+  smtp:
+    enabled: false
+    host: smtp.example.com
+    port: 587
+    username: ""
+    # 从该环境变量读取密码/授权码
+    password_env: SENTINEL_SMTP_PASSWORD
+    sender: ""
+    recipients: []
+    use_starttls: true
+
+report:
+  language: zh
+
+schedule:
+  # mode: cron | interval
+  mode: cron
+  # 每天 08:00 执行
+  cron: "0 8 * * *"
+  # mode=interval 时使用：每 24 小时执行一次
+  interval_hours: 24
+  timezone: Asia/Shanghai
